@@ -1,0 +1,85 @@
+name: Ghost release
+# Daily: test the latest Ghost release once. A pass is recorded as a closed issue; a
+# failure stays open, because it means this module may need a fix.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+    inputs:
+      release:
+        description: Ghost release to test (x.y.z). Empty means the latest release.
+        required: false
+permissions:
+  contents: read
+  issues: write
+concurrency: ghost-release
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pick release
+        id: pick
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_RELEASE: ${{ inputs.release }}
+        run: |
+          release="${INPUT_RELEASE:-$(gh api repos/TryGhost/Ghost/releases/latest -q .tag_name)}"
+          release="${release#v}"
+          if ! [[ "$release" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::Not an exact Ghost release: $release"; exit 1
+          fi
+          echo "release=$release" >> "$GITHUB_OUTPUT"
+          # Scheduled runs test each release once; a manual run always tests.
+          if [ "$GITHUB_EVENT_NAME" = schedule ] &&
+             gh issue list --state all --limit 200 --json title -q '.[].title' | grep -qF "Ghost $release "; then
+            echo "Ghost $release was already tested."
+            echo "run=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          # The Docker image can follow the GitHub release by a day or more.
+          if ! out=$(docker manifest inspect "ghost:$release" 2>&1 > /dev/null); then
+            if grep -qiE 'manifest unknown|no such manifest' <<< "$out"; then
+              echo "::notice::The ghost:$release image is not published yet; the next run will try again."
+              echo "run=false" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+            echo "::error::Could not check the ghost:$release image: $out"; exit 1
+          fi
+          echo "run=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-go@v5
+        if: steps.pick.outputs.run == 'true'
+        with:
+          go-version-file: go.mod
+      - name: Install Podman
+        if: steps.pick.outputs.run == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y podman
+      - name: Verify
+        id: verify
+        if: steps.pick.outputs.run == 'true'
+        continue-on-error: true
+        env:
+          RELEASE: ${{ steps.pick.outputs.release }}
+        run: |
+          set -o pipefail
+          sudo env "PATH=$PATH" python3 scripts/verify-ghost.py "$RELEASE" 2>&1 | tee verify.log
+      - name: Record the result
+        if: steps.pick.outputs.run == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE: ${{ steps.pick.outputs.release }}
+          OUTCOME: ${{ steps.verify.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          result=failed; [ "$OUTCOME" = success ] && result=passed
+          {
+            echo "Ghost $RELEASE **$result** ([run log]($RUN_URL))."
+            echo
+            echo '```'
+            tail -n 60 verify.log
+            echo '```'
+          } > body.md
+          cat body.md >> "$GITHUB_STEP_SUMMARY"
+          issue=$(gh issue create --title "Ghost $RELEASE $result" --body-file body.md)
+          if [ "$result" = passed ]; then gh issue close "$issue"; else exit 1; fi

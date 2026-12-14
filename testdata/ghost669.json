@@ -1,0 +1,291 @@
+{
+  "release": "6.69.0",
+  "source_commit": "056f6bfa657f2175b924106fcb25c3fc245bb4e7",
+  "now": "2026-10-17T12:00:00.000Z",
+  "issuer": "https://ghost.example.test/members/api",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "RSA",
+        "n": "z8RB6DPTPAYKt4c7iBncuZz3HKJwHs4epyRe1R1h5fxEMkaFbYkKNKuxFj5KpkwJjZSYyFkzS8Z8lx_bvsF8IWFy_U0R13eYjf0m7rzsbsDvaEI7P7i-fe8MVYXb7RRGq9EDv7yHAfFoe6sbFMaau16VFUD8A7CB4YlsnRvb1dCKqbrRczWDqoB9EBzRtDKyGSWepLa_PFJm4wqgYgaJuXA1IsaVxWfE1GIA4FVxaiPdYG0Ha-SM-0gbIVDcZcPjdjRT3Bqh16zAbqsrOo28h6aWeRsx0cG-OSEM022P7Yamj_pQV9e_5HjPM48SrApacZZwOuqza0zYDYy_hUilMw",
+        "e": "AQAB",
+        "kid": "Qmh1Gkq08lIhtKxmBpvW5l1Arv-RbWfcSwUhbRQYc3I",
+        "use": "sig"
+      }
+    ]
+  },
+  "identity": "eyJhbGciOiJSUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IlFtaDFHa3EwOGxJaHRLeG1CcHZXNWwxQXJ2LVJiV2ZjU3dVaGJSUVljM0kifQ.eyJzdWIiOiJtZW1iZXJAZXhhbXBsZS5jb20iLCJraWQiOiJRbWgxR2txMDhsSWh0S3htQnB2VzVsMUFydi1SYldmY1N3VWhiUlFZYzNJIiwic2NvcGUiOiJtZW1iZXJzOmlkZW50aXR5IiwiaWF0IjoxNzkyMjM4NDAwLCJleHAiOjE3OTIyMzkwMDAsImF1ZCI6Imh0dHBzOi8vZ2hvc3QuZXhhbXBsZS50ZXN0L21lbWJlcnMvYXBpIiwiaXNzIjoiaHR0cHM6Ly9naG9zdC5leGFtcGxlLnRlc3QvbWVtYmVycy9hcGkifQ.GfAtLxA12jGudATiluUYDUI1gL7mckjsgoDmCApOs7STG7HWubKPZ86t67AA2YJ-s9s1XUMfp7yUhvnVDOY_B1FPRtzfjhXQYZkCqHdj2E1Ks39KJ1NXtiGgO8xy-cNhAMiFi4EB6TxfBQ2ZxJrZBooYmfKYAHNPBxSALYA_MvWLZ6H70yJ0ntQLzrK-PG69UxlCl1G-V-1Z04o4R2fYf2wBAIFPrFZxONj3gKgEaR29jAWmVVN393XebR9e6EDbwB0S6ZEbUQ3fQWB2zzgJnA290GiEPYOxW95kq-Ydc1uDFwAaXQv3UzMptJrHgHnfBd54VHIFP-3-y6tVpMgSww",
+  "entitlement": "eyJhbGciOiJSUzUxMiIsInR5cCI6IkpXVCIsImtpZCI6IlFtaDFHa3EwOGxJaHRLeG1CcHZXNWwxQXJ2LVJiV2ZjU3dVaGJSUVljM0kifQ.eyJzdWIiOiJtZW1iZXJAZXhhbXBsZS5jb20iLCJraWQiOiJRbWgxR2txMDhsSWh0S3htQnB2VzVsMUFydi1SYldmY1N3VWhiUlFZYzNJIiwic2NvcGUiOiJtZW1iZXJzOmVudGl0bGVtZW50czpyZWFkIiwibWVtYmVyX3V1aWQiOiIwMTIzNDU2Ny04OWFiLWNkZWYtMDEyMy00NTY3ODlhYmNkZWYiLCJwYWlkIjp0cnVlLCJhY3RpdmVfdGllcl9pZHMiOlsiMTEyMzQ1Njc4OWFiY2RlZjAxMjM0NTY3Il0sImp0aSI6IjMxOTI3NWQ2LWVhODQtNDIzOS1hMjI4LTkzODgzMjI3ZmVjNyIsImlhdCI6MTc5MjIzODQwMCwiZXhwIjoxNzkyMjM4NzAwLCJhdWQiOiJodHRwczovL2dob3N0LmV4YW1wbGUudGVzdC9tZW1iZXJzL2FwaSIsImlzcyI6Imh0dHBzOi8vZ2hvc3QuZXhhbXBsZS50ZXN0L21lbWJlcnMvYXBpIn0.Che1MnSFb0y9HBUCebMI7SdSgsBirhEztVLkn4ktecNp-CyTzgWQpUL2M6DqVxymxaElNgUtHsmLk2c8vVOPElXI4-2mCc7ITof7vLi_S7NjbAUCmhxQLHaFwrC4QC0vmj2jDQBE36zRGUCgszbUmiCdHhqNfw4VdrhzruFdurcVDtky9ab_u5lVqRVCTZz5Z1CwQy1F8-w-d_ZxIMtsfJMEszu4Nc5MroKkxtm-tapxL1UQbA6O5lzSEeOyP_KqKfburOI7NsRpR4XXlxKmwZSLR8_AwKadzQcYItU2WlL_okvqIe7YlsZZ13fg0Y4Bf52h8oixE-SCPsZ7h_lQXA",
+  "members": [
+    {
+      "id": "0123456789abcdef01234567",
+      "uuid": "01234567-89ab-cdef-0123-456789abcdef",
+      "email": "member@example.com",
+      "name": "Fixture member",
+      "subscribed": false,
+      "labels": [
+        {
+          "id": "2123456789abcdef01234567",
+          "name": "Organisers"
+        }
+      ],
+      "subscriptions": [],
+      "comped": false,
+      "status": "free",
+      "tiers": [],
+      "current_subscription": null
+    },
+    {
+      "id": "0123456789abcdef01234567",
+      "uuid": "01234567-89ab-cdef-0123-456789abcdef",
+      "email": "member@example.com",
+      "name": "Fixture member",
+      "subscribed": false,
+      "labels": [
+        {
+          "id": "2123456789abcdef01234567",
+          "name": "Organisers"
+        }
+      ],
+      "subscriptions": [
+        {
+          "id": "sub_fixture",
+          "status": "active",
+          "start_date": "2026-10-17T12:00:00.000Z",
+          "current_period_end": "2026-10-18T12:00:00.000Z",
+          "cancel_at_period_end": true,
+          "price": {
+            "id": "price_fixture",
+            "tier": {
+              "id": "prod_fixture",
+              "tier_id": "1123456789abcdef01234567"
+            }
+          },
+          "tier": {
+            "id": "1123456789abcdef01234567",
+            "name": "Fixture tier",
+            "type": "paid",
+            "active": true,
+            "expiry_at": "2026-10-18T12:00:00.000Z"
+          }
+        }
+      ],
+      "comped": false,
+      "status": "paid",
+      "tiers": [
+        {
+          "id": "1123456789abcdef01234567",
+          "name": "Fixture tier",
+          "type": "paid",
+          "active": true,
+          "expiry_at": "2026-10-18T12:00:00.000Z"
+        }
+      ],
+      "current_subscription": null
+    },
+    {
+      "id": "0123456789abcdef01234567",
+      "uuid": "01234567-89ab-cdef-0123-456789abcdef",
+      "email": "member@example.com",
+      "name": "Fixture member",
+      "subscribed": false,
+      "labels": [
+        {
+          "id": "2123456789abcdef01234567",
+          "name": "Organisers"
+        }
+      ],
+      "subscriptions": [
+        {
+          "id": "",
+          "tier": {
+            "id": "1123456789abcdef01234567",
+            "name": "Fixture tier",
+            "type": "paid",
+            "active": true,
+            "expiry_at": "2026-10-18T12:00:00.000Z"
+          },
+          "customer": {
+            "id": "",
+            "name": "Fixture member",
+            "email": "member@example.com"
+          },
+          "plan": {
+            "id": "",
+            "nickname": "Complimentary",
+            "interval": "year",
+            "currency": "USD",
+            "amount": 0
+          },
+          "status": "active",
+          "start_date": "2026-10-17T12:00:00.000Z",
+          "default_payment_card_last4": "****",
+          "cancel_at_period_end": false,
+          "cancellation_reason": null,
+          "current_period_end": "2026-10-18T12:00:00.000Z",
+          "price": {
+            "id": "",
+            "price_id": "",
+            "nickname": "Complimentary",
+            "amount": 0,
+            "interval": "year",
+            "type": "recurring",
+            "currency": "USD",
+            "tier": {
+              "id": "",
+              "tier_id": "1123456789abcdef01234567"
+            }
+          }
+        }
+      ],
+      "comped": true,
+      "status": "comped",
+      "tiers": [
+        {
+          "id": "1123456789abcdef01234567",
+          "name": "Fixture tier",
+          "type": "paid",
+          "active": true,
+          "expiry_at": "2026-10-18T12:00:00.000Z"
+        }
+      ],
+      "current_subscription": null
+    },
+    {
+      "id": "0123456789abcdef01234567",
+      "uuid": "01234567-89ab-cdef-0123-456789abcdef",
+      "email": "member@example.com",
+      "name": "Fixture member",
+      "subscribed": false,
+      "labels": [
+        {
+          "id": "2123456789abcdef01234567",
+          "name": "Organisers"
+        }
+      ],
+      "subscriptions": [
+        {
+          "id": "",
+          "tier": {
+            "id": "1123456789abcdef01234567",
+            "name": "Fixture tier",
+            "type": "paid",
+            "active": true,
+            "expiry_at": null
+          },
+          "customer": {
+            "id": "",
+            "name": "Fixture member",
+            "email": "member@example.com"
+          },
+          "plan": {
+            "id": "",
+            "nickname": "Complimentary",
+            "interval": "year",
+            "currency": "USD",
+            "amount": 0
+          },
+          "status": "active",
+          "start_date": "2026-10-17T12:00:00.000Z",
+          "default_payment_card_last4": "****",
+          "cancel_at_period_end": false,
+          "cancellation_reason": null,
+          "current_period_end": null,
+          "price": {
+            "id": "",
+            "price_id": "",
+            "nickname": "Complimentary",
+            "amount": 0,
+            "interval": "year",
+            "type": "recurring",
+            "currency": "USD",
+            "tier": {
+              "id": "",
+              "tier_id": "1123456789abcdef01234567"
+            }
+          }
+        }
+      ],
+      "comped": true,
+      "status": "comped",
+      "tiers": [
+        {
+          "id": "1123456789abcdef01234567",
+          "name": "Fixture tier",
+          "type": "paid",
+          "active": true,
+          "expiry_at": null
+        }
+      ],
+      "current_subscription": null
+    },
+    {
+      "id": "0123456789abcdef01234567",
+      "uuid": "01234567-89ab-cdef-0123-456789abcdef",
+      "email": "member@example.com",
+      "name": "Fixture member",
+      "subscribed": false,
+      "labels": [
+        {
+          "id": "2123456789abcdef01234567",
+          "name": "Organisers"
+        }
+      ],
+      "subscriptions": [
+        {
+          "id": "",
+          "tier": {
+            "id": "1123456789abcdef01234567",
+            "name": "Fixture tier",
+            "type": "paid",
+            "active": true,
+            "expiry_at": "2026-10-18T12:00:00.000Z"
+          },
+          "customer": {
+            "id": "",
+            "name": "Fixture member",
+            "email": "member@example.com"
+          },
+          "plan": {
+            "id": "",
+            "nickname": "Gift subscription",
+            "interval": "year",
+            "currency": "EUR",
+            "amount": 5000
+          },
+          "status": "active",
+          "start_date": "2026-10-17T12:00:00.000Z",
+          "default_payment_card_last4": "****",
+          "cancel_at_period_end": false,
+          "cancellation_reason": null,
+          "current_period_end": "2026-10-18T12:00:00.000Z",
+          "price": {
+            "id": "",
+            "price_id": "",
+            "nickname": "Gift subscription",
+            "amount": 5000,
+            "interval": "year",
+            "type": "recurring",
+            "currency": "EUR",
+            "tier": {
+              "id": "",
+              "tier_id": "1123456789abcdef01234567"
+            }
+          }
+        }
+      ],
+      "comped": false,
+      "status": "gift",
+      "tiers": [
+        {
+          "id": "1123456789abcdef01234567",
+          "name": "Fixture tier",
+          "type": "paid",
+          "active": true,
+          "expiry_at": "2026-10-18T12:00:00.000Z"
+        }
+      ],
+      "current_subscription": null
+    }
+  ]
+}
