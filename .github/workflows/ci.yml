@@ -26,7 +26,7 @@ jobs:
       fail-fast: false
       matrix:
         # The oldest accepted release, and the newest when this module last changed.
-        release: ["6.67.0", "6.83.0"]
+        release: ["6.67.0", "6.84.0"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
